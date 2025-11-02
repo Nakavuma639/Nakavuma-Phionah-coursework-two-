@@ -1,0 +1,332 @@
+/*General styles*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* index.html */
+.hero {
+    background-image: url("images/image2.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    text-align: center;   
+    background-position: center;   
+}
+
+.home {
+    color: white; 
+    padding: 15px;
+    font: bolder;
+    font-size: larger;
+} 
+.simpleh2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: black;
+}
+
+.simple p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+.btn {
+    background-color: rgb(44, 24, 24);
+    display: inline-block;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+    margin-top: 100px;
+}
+
+.btn:hover {
+background-color: green;
+}
+
+/* Aboutus.html*/
+.about {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+    font-family: sans-serif;
+    color: grey;
+} 
+
+.about div {
+    background-color:white;
+    padding: 30px;
+    border-radius: 10px;
+
+}
+
+.about h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: black;
+}
+
+.about p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+/* contact.html */
+body{
+    font-family: sans-serif;
+    color: black;
+    line-height: 1.5;
+    background-color: whitesmoke;
+}
+.contact-section img{
+    position: relative;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    
+}
+.quick-links a{
+
+}
+
+.contact-section{
+    width: 90vw;
+    margin: 30px auto;
+    padding: 40px 60px;
+    text-align: center;
+}
+.contact-section h1{
+    font-size: xx-large;
+    margin-bottom: 10px;
+    color:rgb(12, 12, 228);
+}
+.contact-section h3{
+    color: rgb(87, 87, 236);
+    font-size: 20px;
+}
+.contact-form{
+    max-width: 600px;
+    margin: 3px auto;
+    padding: 2px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px;
+}
+.contact-form form{
+   width: 95%;
+}
+.contact-form h2{
+    color: green;
+    margin-bottom: 2px;
+    text-align: center;
+}
+.contact-form label{
+    font-weight: bold;
+    color: darkslategray;
+    margin-left: 25px;
+
+}
+.contact-form input,select,textarea{
+    margin-left: 25px;
+}
+.contact-form button{
+    background: green;
+    color: white;
+    padding: 12px 40px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    width: auto;
+    display: block;
+    margin: 0 auto;
+    
+}
+.contact-form button:hover{
+    background: mediumseagreen;
+}
+.contact-form textarea{
+    resize: none;
+}
+/* logo */
+.logo{
+    padding: 2px 0;
+    background: white;
+    text-align: center;
+
+}
+.logo img{
+    width: 150px;
+}
+/* Navigation */
+nav{
+    background: green;
+    padding: 1px 0;
+    border-bottom: 0 2px 5px black;
+    text-align: center;
+    height: 50px;
+    box-shadow: 0 2px 5px black;
+    margin-bottom: 30px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+nav a:hover{
+    color: black;
+}
+/* footer */
+footer{
+    background: green;
+    color: white;
+    padding: 2px 0 ipx 0;
+    margin-top: 100px;
+
+
+}
+.footer{
+    width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    padding: o 1px;
+}
+.footer h4{
+    text-align: center;
+}
+.social a{
+    color: white;
+    display: block;
+    margin: 1px 0;
+    text-decoration: none;
+    font-size:larger;
+}
+.social a:hover{
+    color: blue;
+}
+.bottom{
+    text-align: center;
+    margin-top: 2px;
+    padding-top: 2px;
+    border-top: 1px solid lightblue;
+}
+
+/* reprt.html */
+.report{
+    background-color: white;
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow:0 4px 20px black;
+    text-align: center;
+}
+ .report h1{
+  color: darkgreen;  
+  margin: 0 auto 20px;
+
+}
+.report p{
+    color:grey;
+    margin-bottom: 25px;
+    font-size: 20px;
+
+}
+.pea p{
+    color: rgb(20, 29, 4);
+    font-style: italic;
+}
+.report h2{
+    color: darkolivegreen;
+    margin-bottom: 10px;
+}
+.report form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.report select,textarea,input[type="text"],input[type="file"]{
+    width: 90%;
+    padding: 12px;
+    border: 1px solid grey;
+    border-radius: 8px;
+    
+}
+.report select,textarea,input{
+    border-color:darkolivegreen;
+    box-shadow: 0 6px 0 rgb(51, 65, 51);
+    outline: none;
+}
+.report textarea{
+    resize: none;
+    height: 100PX;
+
+}
+ .report button{
+    background-color: rgb(42, 129, 42);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+
+ }
+ button:hover{
+    background-color: rgb(20, 27, 9);
+    
+ }
+ .quick-links a{
+    display: block;
+    text-decoration: none;
+    color: white;
+ }
+ .quick-links a:hover{
+    color: blue; 
+ }
+ .phio h4, .social h4, .quick-links h4{
+    text-transform: uppercase;
+    color: rgb(162, 162, 240);
+ }
+ .simple div {
+    background-color:white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 30px;
+    width: 70%;
+    margin: 25PX auto;
+
+}
+@media(max-width: 780px){
+    .footer{
+        width: 100%;
+        display: block;
+        text-align: center;
+    }
+    .quick-links, .phio, .social, .bottom{
+        width: 100%;
+    }
+    .contact-section img{
+        width: 100% !important;
+        max-width: 780px !important;
+        height: auto;
+    }
+    .contact-section{
+        width: 100% !important;
+    }
+    .hero img{
+        max-width: 780px;
+    }
+}
+
+
